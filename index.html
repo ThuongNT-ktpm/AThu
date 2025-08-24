@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dành tặng cho người dễ thương 💖</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#ff69b4" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <div id="startStage">
+      <img
+        src="images/giftbox.png"
+        alt="Hộp quà"
+        width="300"
+        height="300"
+        class="gift-image"
+        onclick="startApp()"
+      />
+      <p>Nhấn vào hộp quà để mở điều bất ngờ!</p>
+    </div>
+    <div id="inputStage" style="display: none"></div>
+    <div id="loveStage" style="display: none">
+      <p id="lovePrompt">Chạm đủ 4 love ❤️ để nhận combo quà từ anh nè</p>
+      <div id="loveIcons">
+        <span class="love-icon" onclick="tapLove(1)">
+          ❤️<span class="love-letter"></span>
+        </span>
+        <span class="love-icon" onclick="tapLove(2)">
+          ❤️<span class="love-letter"></span>
+        </span>
+        <span class="love-icon" onclick="tapLove(3)">
+          ❤️<span class="love-letter"></span>
+        </span>
+        <span class="love-icon" onclick="tapLove(4)">
+          ❤️<span class="love-letter"></span>
+        </span>
+      </div>
+    </div>
+    <div id="cardStage" style="display: none">
+      <div class="card">
+        <img src="images/cute.gif" alt="Cute gif" class="gif" />
+        <p id="loveMsg"></p>
+      </div>
+    </div>
+
+    <audio
+      id="bgMusic"
+      src="audio/Anh Thương Em Nhất Mà- - Lã. x Log x TiB - OFFICIAL - YouTube.mp3"
+      loop
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
